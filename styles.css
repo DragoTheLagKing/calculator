@@ -1,0 +1,84 @@
+body{ 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: slategray
+}
+
+.container{
+    width: 500px;
+    height: 700px;
+    background-color: darkgray;
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.screen{
+    height: 30%;
+    width: 97%;
+    margin: 10px auto;
+    background-color: lightgray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.buttons{
+    height: 70%;
+    width: 97%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    border: none;
+    justify-content: center;
+    justify-content: space-between;
+}
+button{
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    justify-content: center;
+    align-items: center;    
+    display: flex;
+    user-select: none;
+    outline: none;
+    padding: 10px;
+    margin: 5px;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    color: #333;
+    transition: all 0.2s ease-in-out;
+    width: 97%;
+    height: 97%;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    align-self: center;
+
+
+}
+button:hover{
+    background-color:rgb(238, 238, 238);
+    cursor: pointer;
+}
+button:active{
+    background-color: rgb(200, 200, 200);
+}
+
+.result{
+    color: rgb(95, 95, 95)
+}
